@@ -1,0 +1,1171 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Homelyt",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kitpro.site",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Team",
+            "screenshot": "screenshots\/our-team.jpg",
+            "source": "templates\/our-team.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/our-team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Properties",
+            "screenshot": "screenshots\/properties.jpg",
+            "source": "templates\/properties.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/properties\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ's",
+            "screenshot": "screenshots\/faq-s.jpg",
+            "source": "templates\/faq-s.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.jpg",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Newsletter Metform",
+            "screenshot": "screenshots\/newsletter-metform.jpg",
+            "source": "templates\/newsletter-metform.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/newsletter-metform\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Metform",
+            "screenshot": "screenshots\/contact-metform.jpg",
+            "source": "templates\/contact-metform.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/contact-metform\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/kitpro.site\/homelyt\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.4.0",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "2.6.9",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "Jegtheme"
+        },
+        {
+            "name": "Ultimate Addons for Elementor Lite",
+            "version": "2.1.0",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.5.0",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.25.9",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "1-60.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/1-60-800x467.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/faq-s.json",
+                    "name": "FAQ's"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 211820,
+            "dimensions": [
+                1200,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "10-26.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/10-26-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 74681,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "11-27.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/11-27-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 173521,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "12-28.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/12-28-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 203201,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "logoipsum-213.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-213.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 5637,
+            "dimensions": [
+                550,
+                146
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-216.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-216.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 5190,
+            "dimensions": [
+                558,
+                142
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-217.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-217.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 6486,
+            "dimensions": [
+                517,
+                133
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-218.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-218.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 6052,
+            "dimensions": [
+                583,
+                125
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-325.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-325-800x146.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 9076,
+            "dimensions": [
+                917,
+                167
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "13-22.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/13-22-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 58624,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "6.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/6-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 12045,
+            "dimensions": [
+                1496,
+                1496
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "14.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/14-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 42209,
+            "dimensions": [
+                2134,
+                2134
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "15.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/15-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 35458,
+            "dimensions": [
+                2134,
+                2134
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "16.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/16-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 33602,
+            "dimensions": [
+                2134,
+                2134
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "18-15.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/18-15-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 112692,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "17-17.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/17-17-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 94546,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "9-27.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/9-27-800x560.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                }
+            ],
+            "filesize": 86900,
+            "dimensions": [
+                1000,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "19-15.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/19-15-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 78705,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "20-13.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/20-13-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                }
+            ],
+            "filesize": 130110,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "21.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/21-800x960.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/faq-s.json",
+                    "name": "FAQ's"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 210468,
+            "dimensions": [
+                1000,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "9.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/9-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 10825,
+            "dimensions": [
+                1388,
+                1388
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "9-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/9-1-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 10825,
+            "dimensions": [
+                1388,
+                1388
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "22.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/22-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 42193,
+            "dimensions": [
+                2134,
+                2134
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "23.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/23-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 30992,
+            "dimensions": [
+                2134,
+                2134
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "24.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/24-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 42807,
+            "dimensions": [
+                2134,
+                2134
+            ],
+            "image_source": "commercial_license",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "30-15.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/30-15-800x467.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                }
+            ],
+            "filesize": 205443,
+            "dimensions": [
+                1200,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "29-19.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/29-19-800x467.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                }
+            ],
+            "filesize": 174416,
+            "dimensions": [
+                1200,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "28-23.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/28-23-800x467.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                }
+            ],
+            "filesize": 181678,
+            "dimensions": [
+                1200,
+                700
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "25-26.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/25-26-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                }
+            ],
+            "filesize": 66558,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "27-18.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/27-18-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 131144,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "26-21.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/26-21-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                }
+            ],
+            "filesize": 82163,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "2-43.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/2-43-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/properties.json",
+                    "name": "Properties"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 107924,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "25.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/25.png",
+            "templates": [
+                {
+                    "source": "templates\/faq-s.json",
+                    "name": "FAQ's"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 11335,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "26.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/26.png",
+            "templates": [
+                {
+                    "source": "templates\/faq-s.json",
+                    "name": "FAQ's"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 12048,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/JG4K2AH6X9"
+        },
+        {
+            "filename": "logoipsum-213-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-213-1.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 5560,
+            "dimensions": [
+                550,
+                146
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-216-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-216-1.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 5180,
+            "dimensions": [
+                558,
+                142
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-217-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-217-1.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 6339,
+            "dimensions": [
+                517,
+                133
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-218-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-218-1.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 6044,
+            "dimensions": [
+                583,
+                125
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "logoipsum-325-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/logoipsum-325-1-800x146.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 9072,
+            "dimensions": [
+                917,
+                167
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "3-2.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/homelyt\/wp-content\/uploads\/sites\/340\/2025\/02\/3-2-800x186.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 24689,
+            "dimensions": [
+                1952,
+                454
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        }
+    ]
+}
